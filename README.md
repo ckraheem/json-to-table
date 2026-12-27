@@ -25,7 +25,7 @@ A lightweight, client-side web tool to convert and visualize JSON data as intera
 - **Dark Mode**: Toggle between light and dark themes
 - **History**: Saves your last 10 conversions locally
 - **Statistics**: View record counts and numeric summaries
-- **Zero Installation**: Single HTML file, works offline
+- **Zero Installation**: Single HTML file, runs in your browser
 
 ## 🚀 Live Demo
 
