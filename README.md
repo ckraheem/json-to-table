@@ -131,7 +131,7 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 
 ## 📧 Support
 
-For questions or issues, please [open an issue](https://github.com/ckraheem/json-table/issues) on GitHub.
+For questions or issues, please [open an issue](https://github.com/ckraheem/json-to-table/issues) on GitHub.
 
 ---
 
